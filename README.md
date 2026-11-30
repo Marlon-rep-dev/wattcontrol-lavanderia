@@ -33,3 +33,12 @@ Para ejecutarlo en Windows:
 .\wattcontrol.exe
 ```
 
+## EA3 - WattControl: una semana real
+
+En esta segunda etapa se amplió el programa para simular el consumo de energía durante siete días (168 horas).
+
+Se incorporaron:
+- Matriz de precios de energía para los siete días y 24 horas.
+- Matriz para almacenar los costos horarios.
+- Funciones propias y sobrecarga de funciones.
+- Reporte semanal de costos y ahorro energético.
